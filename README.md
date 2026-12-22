@@ -1,6 +1,8 @@
+<img src="assets/vansh.jpg" alt="Vansh Singh Solanki — Software development and applied AI" width="100%">
+
 When I joined KIET, I wanted to ask a senior what to study before classes began. Finding someone to ask turned out to be the hard part. That’s why I built [Campus Connect](https://github.com/vanshsinghsolanki/campus-connect-kiet).
 
-I’m **Vansh Singh Solanki**, an MCA student at **KIET Deemed to be University**. I’m learning how to build and test web applications, with a particular interest in Python APIs and applied AI.
+I studied commerce before starting my **MCA at KIET Deemed to be University**. These days I’m learning how to build Python APIs, test the rules behind them and connect them to web interfaces.
 
 ## Selected projects
 
@@ -14,6 +16,6 @@ Campus Connect is my individual project. CareSync AI is our **Team Rocket** caps
 
 ## Beyond the code
 
-I volunteer with **NIVA Gift a Smile Foundation**, where I help coordinate intern onboarding and digital operations. That work has made me interested in what happens between one person finishing a task and the next person picking it up.
+At **NIVA Gift a Smile Foundation**, I volunteer in digital operations. I help onboard interns, organize volunteer records and coordinate community sessions.
 
 I’m looking for **software development internships** and student projects where I can contribute to a web app or a Python backend. [Connect with me on LinkedIn](https://www.linkedin.com/in/vansh-singh-solanki/).
